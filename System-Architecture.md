@@ -116,7 +116,7 @@ The AI integration supports:
 
 AI-related functionality processes relevant user information and returns results that are presented through the application interface.
 
-Further details regarding AI inputs, outputs, validation, and limitations are available on the [[AI Features](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/AI-Features)](AI-Features) page.
+Further details regarding AI inputs, outputs, validation, and limitations are available on the [[AI Features](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/System-Architecture/AI-Features)](AI-Features) page.
 
 ## 5. Testing and Quality Assurance
 
@@ -159,4 +159,4 @@ The repository structure separates application development, backend configuratio
 
 ---
 
-[[Back to Home](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/Home)](Home) | [[Setup and Installation](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/Setup-and-Installation)](Setup-and-Installation) | [[Core Features](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/Core-Features)](Core-Features) | [[AI Features](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/AI-Features)](AI-Features)
+[[Back to Home](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/System-Architecture/Home)](Home) | [[Setup and Installation](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/System-Architecture/Setup-and-Installation)](Setup-and-Installation) | [[Core Features](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/System-Architecture/Core-Features)](Core-Features) | [[AI Features](https://github.com/CodeVoyager9212/Ctrl-Alt-Elite/wiki/System-Architecture/AI-Features)](AI-Features)
